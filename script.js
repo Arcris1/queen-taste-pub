@@ -12,8 +12,8 @@ const PAGES = [
 
   { group: 'eat', title: 'K-Noodle Series',   sub: 'Buldak, Samyang, Jin Ramen, pho',     file: 'images/k-noodle.jpg' },
   { group: 'eat', title: 'Short Orders',      sub: 'Japchae, chopsuey, chicken, kare-kare', file: 'images/short-orders.jpg' },
-  { group: 'eat', title: 'Silog Rice Meals',  sub: 'Longsilog, tosilog, bangsilog',       file: 'images/silog-rice.jpg' },
-  { group: 'eat', title: 'Korean Rice Meals', sub: 'Bibimbap, bulgogi, katsu',            file: 'images/korean-rice.jpg' },
+  { group: 'eat', title: 'Silog Rice Meals',  sub: 'Longasilog, chicksilog, bangsilog',       file: 'images/silog-rice.jpg' },
+  { group: 'eat', title: 'Korean Rice Meals', sub: 'Bibimbap, bulgogi, katsu, yukgaejang',            file: 'images/korean-rice.jpg' },
   { group: 'eat', title: 'Sizzling Plates',   sub: 'Sisig, pork chop, barkada platters',  file: 'images/sizzling.jpg' },
   { group: 'eat', title: 'Siesta',            sub: 'Tteokbokki, kimbap, mandu, fries',    file: 'images/siesta.jpg' },
 
